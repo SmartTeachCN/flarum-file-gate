@@ -1,0 +1,22 @@
+{
+  "name": "smartteachcn/flarum-file-gate",
+  "version": "0.1.0",
+  "description": "Apply post and tag permissions to legacy file and thumbnail requests",
+  "type": "flarum-extension",
+  "license": "MIT",
+  "require": {
+    "flarum/core": "^2.0.2",
+    "smartteachcn/flarum-upload-access": "^0.1.0",
+    "fof/upload": "^2.1.1"
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "File Gate"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "SmartTeachCN\\FileGate\\": "src/"
+    }
+  }
+}
